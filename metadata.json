@@ -1,0 +1,5 @@
+{
+  "name": "OCR Extractor",
+  "description": "A simple web application to extract text from a pasted image. Paste an image, select the desired area, and use Gemini to perform Optical Character Recognition (OCR).",
+  "requestFramePermissions": []
+}
